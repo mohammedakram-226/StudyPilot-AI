@@ -83,22 +83,13 @@ Before running this project, make sure you have:
 
 ### 1. Clone the Repository
 
-Replace `YOUR_USERNAME` with your GitHub username:
-
 ```bash
-git clone https://github.com/YOUR_USERNAME/StudyPilot-AI.git
+git clone https://github.com/mohammedakram-226/StudyPilot-AI.git
 ```
 
 Then enter the project folder:
 
 ```bash
-cd StudyPilot-AI
-```
-
-Example:
-
-```bash
-git clone https://github.com/mohammedakram122005/StudyPilot-AI.git
 cd StudyPilot-AI
 ```
 
@@ -156,18 +147,10 @@ On macOS/Linux:
 cp .env.example .env
 ```
 
-Then open the `.env` file and replace:
+Then open the `.env` file and add your OpenAI API key:
 
 ```env
 OPENAI_API_KEY=your_openai_api_key_here
-```
-
-with your real OpenAI API key.
-
-Example:
-
-```env
-OPENAI_API_KEY=sk-your-real-api-key-here
 ```
 
 Important: do not upload your real `.env` file to GitHub.
@@ -314,25 +297,7 @@ You can change this value inside `StudyPilot.ipynb`.
 
 ## Files You May Need to Edit
 
-### 1. Repository Clone Link
-
-In this README, replace:
-
-```text
-https://github.com/YOUR_USERNAME/StudyPilot-AI.git
-```
-
-with your real GitHub repository link.
-
-Example:
-
-```text
-https://github.com/mohammedakram122005/StudyPilot-AI.git
-```
-
----
-
-### 2. Model Name
+### 1. Model Name
 
 Inside `StudyPilot.ipynb`, you can change:
 
@@ -344,7 +309,7 @@ Use another available model if needed.
 
 ---
 
-### 3. Maximum Text Length
+### 2. Maximum Text Length
 
 Inside `StudyPilot.ipynb`, you can change:
 
@@ -358,7 +323,7 @@ Decrease it if you want to reduce cost.
 
 ---
 
-### 4. Gradio Port
+### 3. Gradio Port
 
 If the app does not open because the port is busy, change:
 
